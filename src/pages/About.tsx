@@ -42,7 +42,7 @@ const About = () => (
             <div className="space-y-4 text-lg leading-relaxed text-muted-foreground">
               <p><strong className="text-foreground">Make good data and useful automation accessible to growing businesses.</strong></p>
               <p>Many teams are held back by disconnected applications, manual reporting, inconsistent metrics, and processes that do not scale. Adding another tool rarely solves the underlying problem.</p>
-              <p>GoFlow takes an end-to-end view: understand the workflow, connect the right systems, establish reliable data, and introduce automation or AI where it creates practical value.</p>
+              <p>GoFlow Data takes an end-to-end view: understand the workflow, connect the right systems, establish reliable data, and introduce automation or AI where it creates practical value.</p>
             </div>
           </div>
           <div className="rounded-3xl border border-border bg-secondary/40 p-8 md:p-10">

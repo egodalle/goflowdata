@@ -1,4 +1,6 @@
 import { useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
+import { BOOKING_URL, contactTopics } from '@/lib/offers';
 import { motion } from 'framer-motion';
 import { Layout } from '@/components/Layout';
 import { Button } from '@/components/ui/button';
@@ -20,6 +22,11 @@ const contactSchema = z.object({
 
 const Contact = () => {
   const { toast } = useToast();
+  const [searchParams] = useSearchParams();
+  const initialTopic = contactTopics.some((t) => t.value === searchParams.get('topic'))
+    ? (searchParams.get('topic') as string)
+    : 'health-check';
+  const [topic, setTopic] = useState<string>(initialTopic);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [formData, setFormData] = useState({
     name: '',
@@ -45,10 +52,11 @@ const Contact = () => {
 
     try {
       const validatedData = contactSchema.parse(formData);
-      
-      // Send email via edge function
-      const { data, error } = await supabase.functions.invoke('send-contact-email', {
-        body: validatedData,
+      const topicLabel = contactTopics.find((t) => t.value === topic)?.label ?? 'Not specified';
+
+      // Send email via edge function (topic is prepended to the message so the existing function needs no change)
+      const { error } = await supabase.functions.invoke('send-contact-email', {
+        body: { ...validatedData, message: `Looking for: ${topicLabel}\n\n${validatedData.message}` },
       });
 
       if (error) {
@@ -56,8 +64,8 @@ const Contact = () => {
       }
       
       toast({
-        title: 'Message sent!',
-        description: "We'll get back to you within 24 hours.",
+        title: 'Thanks — message sent!',
+        description: 'Ed will reply within one business day.',
       });
       
       setFormData({ name: '', email: '', company: '', message: '' });
@@ -101,10 +109,10 @@ const Contact = () => {
           >
             <span className="gf-eyebrow mb-6">Contact</span>
             <h1 className="mb-6 text-4xl font-semibold tracking-tight text-primary-foreground md:text-5xl">
-              Let's talk about your business goals
+              Book your free data health check
             </h1>
             <p className="text-xl text-primary-foreground/70">
-              Tell us what you're trying to improve. Share a little about your systems, workflow, or data challenge and we'll follow up.
+              Tell us about your stores, channels and the numbers you don't trust yet. Ed replies within one business day to set up a time.
             </p>
           </motion.div>
         </div>
@@ -149,10 +157,21 @@ const Contact = () => {
                     <Calendar className="h-5 w-5 text-accent-foreground" />
                   </div>
                   <div>
-                    <h3 className="font-semibold text-foreground">Schedule a Call</h3>
-                    <p className="text-muted-foreground">
-                      Email us to arrange a discovery conversation about your project.
-                    </p>
+                    <h3 className="font-semibold text-foreground">Book a call</h3>
+                    {BOOKING_URL ? (
+                      <a
+                        href={BOOKING_URL}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-medium text-gf-teal hover:underline"
+                      >
+                        Pick a time on the calendar →
+                      </a>
+                    ) : (
+                      <p className="text-muted-foreground">
+                        Send the form and we'll reply with times for a 30-minute call.
+                      </p>
+                    )}
                   </div>
                 </div>
 
@@ -173,10 +192,10 @@ const Contact = () => {
               <div className="p-6 rounded-xl bg-secondary/50 border border-border">
                 <h3 className="font-semibold text-foreground mb-3">What to Expect</h3>
                 <ul className="space-y-2 text-sm text-muted-foreground">
-                  <li>• Response within 24 hours</li>
-                  <li>• Initial discovery call to understand your needs</li>
-                  <li>• Detailed proposal with timeline and pricing</li>
-                  <li>• No obligation, no pressure</li>
+                  <li>• Reply within one business day</li>
+                  <li>• Free 30-minute data health check call</li>
+                  <li>• One-page report within 48 hours</li>
+                  <li>• Fixed-price proposal only if there's a fit — no pressure</li>
                 </ul>
               </div>
             </motion.div>
@@ -193,6 +212,23 @@ const Contact = () => {
                 <h2 className="mb-6 text-2xl font-semibold tracking-tight text-foreground">
                   Send us a message
                 </h2>
+
+                <div className="mb-6 space-y-2">
+                  <Label htmlFor="topic">What are you looking for?</Label>
+                  <select
+                    id="topic"
+                    name="topic"
+                    value={topic}
+                    onChange={(e) => setTopic(e.target.value)}
+                    className="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+                  >
+                    {contactTopics.map((t) => (
+                      <option key={t.value} value={t.value}>
+                        {t.label}
+                      </option>
+                    ))}
+                  </select>
+                </div>
 
                 <div className="grid md:grid-cols-2 gap-6 mb-6">
                   <div className="space-y-2">
@@ -249,7 +285,7 @@ const Contact = () => {
                     name="message"
                     value={formData.message}
                     onChange={handleChange}
-                    placeholder="Tell us about your data challenges..."
+                    placeholder="Which channels do you sell on, and which numbers do you not trust yet?"
                     rows={5}
                     className={errors.message ? 'border-destructive' : ''}
                   />
