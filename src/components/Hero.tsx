@@ -27,25 +27,25 @@ export const Hero = () => (
         <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.45 }}>
           <div className="gf-eyebrow mb-7">
             <span className="h-1.5 w-1.5 rounded-full bg-gf-teal" />
-            AI & data engineering
+            E-commerce data & AI engineering
           </div>
           <h1 className="mb-6 max-w-3xl text-4xl font-semibold leading-[1.05] tracking-tight text-white text-balance md:text-5xl lg:text-6xl">
-            Turn your business data into a <span className="gf-gradient-text">competitive advantage.</span>
+            Know your true profit by product and channel <span className="gf-gradient-text">— in 14 days.</span>
           </h1>
           <p className="mb-9 max-w-lg text-lg leading-relaxed text-white/75 md:text-xl">
-            Dependable data platforms, practical AI automation, and connected e-commerce analytics—so your team can decide faster and scale with confidence.
+            We connect Shopify, Amazon and your ad platforms into one trusted dashboard—plus practical AI automation—without you hiring a data team.
           </p>
           <div className="flex flex-col gap-3 sm:flex-row">
             <Button variant="hero" size="lg" asChild>
-              <Link to="/contact">
-                Book a free discovery call <ArrowRight className="h-5 w-5" />
+              <Link to="/health-check">
+                Get a free data health check <ArrowRight className="h-5 w-5" />
               </Link>
             </Button>
             <Button variant="hero-outline" size="lg" asChild>
-              <Link to="/services">Explore services</Link>
+              <Link to="/pricing">See packages &amp; prices</Link>
             </Button>
           </div>
-          <p className="mt-8 text-sm text-white/40">Project-based work · Ongoing engineering support</p>
+          <p className="mt-8 text-sm text-white/40">Free 30-minute check · Fixed-price projects from $3,500 · Monthly support</p>
         </motion.div>
 
         <motion.div
@@ -66,7 +66,7 @@ export const Hero = () => (
             <div className="p-5 md:p-6">
               <div className="mb-5 flex items-center justify-between">
                 <div>
-                  <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-gf-teal">The GoFlow approach</p>
+                  <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-gf-teal">The GoFlow Data approach</p>
                   <p className="mt-1 text-base font-semibold text-white">Disconnected tools → useful intelligence</p>
                 </div>
                 <div className="flex gap-1.5">

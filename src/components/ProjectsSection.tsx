@@ -94,8 +94,8 @@ export const ProjectsSection = () => (
             </div>
             <div className="flex flex-1 flex-col p-7 pt-5">
               <h3 className="mb-3 text-xl font-semibold tracking-tight text-foreground">{project.title}</h3>
-              <p className="mb-5 text-sm leading-relaxed text-muted-foreground">{project.problem}</p>
-              <p className="mb-5 mt-auto text-sm font-medium text-foreground">{project.outcome}</p>
+              <p className="mb-4 text-sm leading-relaxed text-muted-foreground"><span className="font-semibold text-foreground">Problem: </span>{project.problem}</p>
+              <p className="mb-5 mt-auto text-sm text-foreground"><span className="font-semibold text-gf-teal">Result: </span>{project.outcome}</p>
               <div className="flex flex-wrap gap-2 border-t border-border pt-4">
                 {project.tools.map((tool) => (
                   <span key={tool} className="rounded-full bg-secondary px-2.5 py-1 text-xs text-secondary-foreground">
@@ -107,6 +107,11 @@ export const ProjectsSection = () => (
           </motion.article>
         ))}
       </div>
+
+      <p className="mt-10 text-center text-muted-foreground">
+        Want clarity like this for your store?{' '}
+        <Link to="/health-check" className="font-medium text-gf-teal hover:underline">Get a free data health check →</Link>
+      </p>
     </div>
   </section>
 );

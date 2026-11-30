@@ -5,13 +5,17 @@ const footerLinks = {
   company: [
     { label: 'About', href: '/about' },
     { label: 'Services', href: '/services' },
+    { label: 'Pricing', href: '/pricing' },
     { label: 'Projects', href: '/projects' },
+    { label: 'Tech stack', href: '/tech-stack' },
+    { label: 'Blog', href: '/blog' },
     { label: 'Contact', href: '/contact' },
   ],
   solutions: [
     { label: 'Data platforms', href: '/services#data-platforms' },
     { label: 'AI automation', href: '/services#ai-automation' },
     { label: 'E-commerce analytics', href: '/services#ecommerce' },
+    { label: 'Free data health check', href: '/health-check' },
   ],
 };
 

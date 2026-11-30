@@ -7,8 +7,8 @@ import { motion, AnimatePresence } from 'framer-motion';
 const navLinks = [
   { href: '/', label: 'Home' },
   { href: '/services', label: 'Services' },
+  { href: '/pricing', label: 'Pricing' },
   { href: '/projects', label: 'Work' },
-  { href: '/tech-stack', label: 'Stack' },
   { href: '/blog', label: 'Blog' },
   { href: '/about', label: 'About' },
 ];
@@ -24,7 +24,7 @@ export const Navbar = () => {
           <div className="flex h-8 w-8 items-center justify-center rounded-full gf-gradient-bg">
             <span className="text-sm font-bold text-accent-foreground">G</span>
           </div>
-          <span className="text-[15px] font-semibold tracking-tight text-white">GoFlow</span>
+          <span className="text-[15px] font-semibold tracking-tight text-white">GoFlow Data</span>
         </Link>
 
         <div className="hidden items-center gap-1 lg:flex">
@@ -46,7 +46,7 @@ export const Navbar = () => {
 
         <div className="hidden lg:block">
           <Button variant="accent" size="sm" className="rounded-full px-4" asChild>
-            <Link to="/contact">Book a call</Link>
+            <Link to="/health-check">Free data health check</Link>
           </Button>
         </div>
 
@@ -81,8 +81,8 @@ export const Navbar = () => {
                 </Link>
               ))}
               <Button variant="accent" className="mt-2 w-full rounded-full" asChild>
-                <Link to="/contact" onClick={() => setIsOpen(false)}>
-                  Book a call
+                <Link to="/health-check" onClick={() => setIsOpen(false)}>
+                  Free data health check
                 </Link>
               </Button>
             </div>

@@ -16,9 +16,9 @@ interface CTASectionProps {
 export const CTASection = ({
   title = "Let's solve the right problem.",
   description = "Tell us what you're trying to improve. We'll help shape a practical first step—data platform, AI workflow, or commerce analytics.",
-  primaryCTA = "Book a free discovery call",
+  primaryCTA = "Get a free data health check",
   secondaryCTA = "View our work",
-  primaryLink = "/contact",
+  primaryLink = "/health-check",
   secondaryLink = "/projects",
 }: CTASectionProps) => (
   <section className="bg-background px-4 pb-20 md:px-6 md:pb-28">

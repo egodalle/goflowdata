@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion';
 import { Layout } from '@/components/Layout';
 import { CTASection } from '@/components/CTASection';
+import { Packages } from '@/components/Packages';
 import { Database, BrainCircuit, ShoppingCart, CheckCircle2 } from 'lucide-react';
 import serviceData from '@/assets/images/service-data.jpg';
 import serviceAi from '@/assets/images/service-ai.jpg';
@@ -61,7 +62,8 @@ const Services = () => (
         </motion.div>
       </div>
     </section>
-    <section className="gf-section bg-background">
+    <Packages />
+    <section className="gf-section bg-secondary/40">
       <div className="gf-container space-y-8">
         {services.map(({ id, icon: Icon, number, title, intro, description, deliverables, tools, image, imageAlt }) => (
           <motion.article id={id} key={id} initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.45 }} className="gf-card overflow-hidden p-0">
@@ -90,7 +92,7 @@ const Services = () => (
         ))}
       </div>
     </section>
-    <CTASection title="Not sure where to start?" description="Tell us what you are trying to improve. We can help shape a practical first step, whether that is a focused integration, a data platform project, or an AI workflow." primaryCTA="Discuss your project" />
+    <CTASection title="Not sure where to start?" description="Tell us what you are trying to improve. We can help shape a practical first step, whether that is a focused integration, a data platform project, or an AI workflow." primaryCTA="Get a free data health check" primaryLink="/health-check" />
   </Layout>
 );
 
