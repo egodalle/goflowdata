@@ -190,7 +190,8 @@ const Projects = () => {
       <CTASection
         title="Have a Similar Challenge?"
         description="Let's discuss how we can apply our experience to solve your data engineering challenges."
-        primaryCTA="Start a Conversation"
+        primaryCTA="Get a free data health check"
+        primaryLink="/health-check"
       />
     </Layout>
   );
