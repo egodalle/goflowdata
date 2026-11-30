@@ -18,6 +18,9 @@ import DataPulseContact from "./pages/DataPulseContact";
 import DataPulseLogin from "./pages/DataPulseLogin";
 import DataPulseOnboarding from "./pages/DataPulseOnboarding";
 import DataPulseDashboard from "./pages/DataPulseDashboard";
+import HealthCheck from "./pages/HealthCheck";
+import Pricing from "./pages/Pricing";
+import { Privacy, Terms } from "./pages/Legal";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -38,6 +41,10 @@ const App = () => (
             <Route path="/blog/:slug" element={<BlogPost />} />
             <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />
+            <Route path="/health-check" element={<HealthCheck />} />
+            <Route path="/pricing" element={<Pricing />} />
+            <Route path="/privacy" element={<Privacy />} />
+            <Route path="/terms" element={<Terms />} />
             <Route path="/datapulse" element={<DataPulse />} />
             <Route path="/datapulse/demo" element={<DataPulseDemo />} />
             <Route path="/datapulse/contact" element={<DataPulseContact />} />
