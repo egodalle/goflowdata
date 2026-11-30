@@ -1,0 +1,142 @@
+{
+  "siteUrl": "https://goflowdata.com",
+  "defaultImage": "",
+  "routes": [
+    {
+      "path": "/",
+      "title": "GoFlow Data | E-commerce Data Engineering & Profit Dashboards",
+      "description": "Know your true profit by product and channel in 14 days. GoFlow Data connects Shopify, Amazon and ad data in BigQuery and builds profit dashboards and AI automations for growing brands.",
+      "h1": "Know your true profit by product and channel — in 14 days.",
+      "body": [
+        "GoFlow Data builds data platforms, profit dashboards and practical AI automations for growing e-commerce and B2B businesses.",
+        "Free E-commerce Data Health Check: a 30-minute call and a one-page report on where your numbers break and the 3 fixes worth the most money.",
+        "Profit Dashboard in 14 Days, from $3,500 fixed price: Shopify, Amazon and ad platform data in BigQuery, modeled with dbt, with a Looker Studio dashboard of contribution margin by product, channel and campaign.",
+        "Data Team on Demand, from $2,000 per month: pipeline monitoring, new sources and reports, monthly metrics review and AI automations."
+      ]
+    },
+    {
+      "path": "/health-check",
+      "title": "Free E-commerce Data Health Check | GoFlow Data",
+      "description": "A free 30-minute call and one-page report: where your Shopify, Amazon and ad data disagree, what true profit by channel looks like, and the 3 fixes worth the most.",
+      "h1": "Free E-commerce Data Health Check",
+      "body": [
+        "Find out where your e-commerce numbers break — free.",
+        "What you get: a 30-minute call, a one-page report within 48 hours, and 3 fixes ranked by dollar impact. No obligation.",
+        "Who it is for: Shopify brands also selling on Amazon, TikTok Shop, Walmart or wholesale, roughly $1M–$50M in revenue, without an in-house data team."
+      ]
+    },
+    {
+      "path": "/pricing",
+      "title": "Pricing & Packages | GoFlow Data",
+      "description": "Simple, fixed pricing: a free data health check, a Profit Dashboard in 14 days from $3,500, and ongoing data support from $2,000 per month.",
+      "h1": "Simple packages, clear prices",
+      "body": [
+        "Data Health Check — free. 30-minute call and a one-page report.",
+        "Profit Dashboard in 14 Days — from $3,500 fixed price.",
+        "Data Team on Demand — from $2,000 per month.",
+        "AI automation projects are quoted separately, from $2,500."
+      ]
+    },
+    {
+      "path": "/services",
+      "title": "Services & Pricing | GoFlow Data",
+      "description": "Data engineering on BigQuery, Snowflake and dbt, AI automation, and Shopify and Amazon analytics — with packages from a free health check to monthly support.",
+      "h1": "Build a smarter, more connected business.",
+      "body": [
+        "Data Engineering & Cloud Platforms: ETL/ELT pipelines, BigQuery and Snowflake, dbt, Airflow orchestration, data quality.",
+        "AI & Intelligent Automation: LLM assistants, AI agents, RAG, document extraction, workflow automation with human review.",
+        "E-commerce Data Solutions: Shopify, Amazon and marketplace integrations, multi-channel sales, inventory and marketing analytics, automated dashboards."
+      ]
+    },
+    {
+      "path": "/projects",
+      "title": "Case Studies | GoFlow Data",
+      "description": "Selected data engineering projects: compliance pipelines in insurance, real-time call center analytics, cross-platform ad analytics and healthcare reporting modernization.",
+      "h1": "Selected project experience",
+      "body": [
+        "Insurance: custom Airbyte connectors, BigQuery, dbt and Looker so agents could identify clients with violations for targeted services.",
+        "Call center: real-time webhook pipeline into BigQuery with automated failure alerts and BI reporting.",
+        "AdTech: one view across ad publishers with Airbyte, Redshift, dbt and Metabase to identify top campaigns.",
+        "Healthcare: legacy SSRS reporting modernized on Microsoft Fabric and Power BI."
+      ]
+    },
+    {
+      "path": "/tech-stack",
+      "title": "Our Data Stack: Airbyte, dbt, Airflow, BigQuery, Looker | GoFlow Data",
+      "description": "The modern data stack GoFlow Data works with: Airbyte for integration, dbt for transformation, Airflow for orchestration, BigQuery for warehousing and Looker for BI.",
+      "h1": "Tools your team already trusts",
+      "body": [
+        "Airbyte, dbt, Apache Airflow, Google BigQuery and Looker — chosen to fit your needs, budget and existing environment."
+      ]
+    },
+    {
+      "path": "/blog",
+      "title": "Blog: Data Engineering & E-commerce Analytics | GoFlow Data",
+      "description": "Practical guides on data integration, orchestration, transformation and e-commerce analytics from GoFlow Data.",
+      "h1": "Insights & resources",
+      "body": [
+        "Guides on data engineering best practices and tools for growing businesses."
+      ]
+    },
+    {
+      "path": "/blog/airbyte-data-integration",
+      "title": "Airbyte: Open-Source Data Integration Explained | GoFlow Data",
+      "description": "How Airbyte simplifies data extraction and loading with pre-built connectors, making data integration accessible for businesses of all sizes.",
+      "h1": "Airbyte: The Open-Source Data Integration Platform Your Business Needs",
+      "body": [
+        "Discover how Airbyte simplifies data extraction and loading with pre-built connectors, making data integration accessible for businesses of all sizes."
+      ]
+    },
+    {
+      "path": "/blog/apache-airflow-orchestration",
+      "title": "Apache Airflow: Workflow Orchestration for Data Teams | GoFlow Data",
+      "description": "How Apache Airflow helps businesses automate, schedule and monitor complex data workflows reliably.",
+      "h1": "Apache Airflow: Mastering Workflow Orchestration for Modern Data Teams",
+      "body": [
+        "Learn how Apache Airflow helps businesses automate, schedule, and monitor complex data workflows with ease and reliability."
+      ]
+    },
+    {
+      "path": "/blog/dbt-analytics-engineering",
+      "title": "dbt: Turn Raw Data Into Trusted Analytics | GoFlow Data",
+      "description": "How dbt lets analytics engineers transform data in the warehouse with SQL, with built-in testing and documentation.",
+      "h1": "dbt: Transform Your Raw Data Into Trusted Analytics",
+      "body": [
+        "Explore how dbt empowers analytics engineers to transform data directly in the warehouse using SQL, with built-in testing and documentation."
+      ]
+    },
+    {
+      "path": "/about",
+      "title": "About | GoFlow Data",
+      "description": "GoFlow Data helps growing businesses connect their systems, trust their numbers and put data and AI to work — remote-first, serving clients globally.",
+      "h1": "Engineering that makes business data useful.",
+      "body": [
+        "We help growing businesses connect their systems, trust their information, and put data and AI to work on real operational challenges."
+      ]
+    },
+    {
+      "path": "/contact",
+      "title": "Contact & Book a Free Data Health Check | GoFlow Data",
+      "description": "Book a free 30-minute e-commerce data health check or ask about a project. Ed replies within one business day.",
+      "h1": "Book your free data health check",
+      "body": [
+        "Tell us what you are trying to improve. Ed replies within one business day.",
+        "Email: edgodalle@goflowdata.com"
+      ]
+    },
+    {
+      "path": "/privacy",
+      "title": "Privacy Policy | GoFlow Data",
+      "description": "How GoFlow Data handles the information you send through this website.",
+      "h1": "Privacy Policy",
+      "body": ["How GoFlow Data handles the information you send through this website."]
+    },
+    {
+      "path": "/terms",
+      "title": "Terms of Service | GoFlow Data",
+      "description": "Terms for using the GoFlow Data website.",
+      "h1": "Terms of Service",
+      "body": ["Terms for using the GoFlow Data website."]
+    }
+  ]
+}
