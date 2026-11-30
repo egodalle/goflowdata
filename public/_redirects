@@ -1,0 +1,2 @@
+# SPA fallback for Netlify / Cloudflare Pages: real files (per-page HTML) are served first.
+/*    /200.html   200
